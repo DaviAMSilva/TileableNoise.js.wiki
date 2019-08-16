@@ -1,4 +1,4 @@
-# How to use TileableNoise.js
+# About TileableNoise.js
 
 ***
 
